@@ -1,0 +1,147 @@
+{
+  "project_name": "Mane-Kelsa (ಮನೆ-ಕೆಲಸ)",
+  "theme": "light",
+  "archetype": "1 (Organic & Earthy)",
+  "design_philosophy": "High-contrast, highly accessible, icon-heavy UI for semi-literate users in bright outdoor environments. Avoid tech-heavy gradients. Focus on warm, trustworthy colors.",
+  "colors": {
+    "background": {
+      "default": "#F5F5F0",
+      "description": "Warm sand/stone grey background to reduce glare while outdoors."
+    },
+    "surface": {
+      "default": "#FFFFFF",
+      "card": "#FFFFFF",
+      "description": "Pure white for cards and distinct sections to ensure maximum contrast."
+    },
+    "text": {
+      "primary": "#1C1917",
+      "secondary": "#44403C",
+      "inverse": "#FFFFFF",
+      "description": "Stone grey/near black for maximum readability."
+    },
+    "primary": {
+      "default": "#C2410C",
+      "hover": "#9A3412",
+      "foreground": "#FFFFFF",
+      "description": "Warm Terracotta. Used for primary CTAs like 'Login', 'Role Selection', and primary buttons. Creates a trustworthy earthy feel."
+    },
+    "status": {
+      "available": {
+        "bg": "#15803D",
+        "text": "#FFFFFF",
+        "description": "High-contrast Forest Green for 'Available' toggle and badges."
+      },
+      "unavailable": {
+        "bg": "#78716C",
+        "text": "#FFFFFF",
+        "description": "Distinct Gray for 'Offline/Unavailable' states."
+      }
+    },
+    "accent": {
+      "call_button": "#047857",
+      "thumbs_up": "#D97706"
+    }
+  },
+  "typography": {
+    "font_families": {
+      "primary": "'Manrope', sans-serif",
+      "kannada": "'Noto Sans Kannada', sans-serif"
+    },
+    "scales": {
+      "h1": "text-4xl md:text-5xl font-black tracking-tight",
+      "h2": "text-2xl md:text-3xl font-bold",
+      "h3": "text-xl md:text-2xl font-bold",
+      "body_large": "text-lg md:text-xl font-medium",
+      "body": "text-base font-medium",
+      "label": "text-sm font-bold uppercase tracking-wider"
+    },
+    "rules": {
+      "headings": "Never use Inter for headings. Use Manrope for English, Noto Sans Kannada for Kannada.",
+      "bilingual": "Support inline or toggle-based language switching. Text must remain legible at larger sizes for Kannada scripts."
+    }
+  },
+  "spacing_and_layout": {
+    "touch_targets": "Minimum 56px height for all interactive elements (buttons, toggles, inputs) to support semi-literate/elderly users.",
+    "container_padding": "p-4 md:p-6",
+    "card_padding": "p-6",
+    "gap": "gap-4 md:gap-6",
+    "border_radius": {
+      "buttons": "rounded-xl",
+      "cards": "rounded-2xl"
+    },
+    "borders": "Use 2px solid borders (border-stone-200) for cards instead of soft shadows, as shadows can wash out in sunlight.",
+    "grid": "Mobile-first 1-column layout, expanding to 2-column bento grids on larger tablets."
+  },
+  "components": {
+    "availability_toggle": {
+      "description": "Massive toggle button on the Worker Dashboard.",
+      "styles": "h-20 w-full rounded-2xl flex items-center justify-center text-2xl font-bold transition-colors shadow-sm border-2",
+      "state_on": "bg-green-700 text-white border-green-800",
+      "state_off": "bg-stone-500 text-white border-stone-600"
+    },
+    "worker_card": {
+      "description": "Card displaying worker profile, skills, and direct call action.",
+      "styles": "bg-white border-2 border-stone-200 rounded-2xl p-4 flex flex-col gap-4",
+      "image": "w-24 h-24 rounded-full object-cover border-4 border-stone-100 mx-auto",
+      "call_button": "w-full h-16 rounded-xl bg-green-700 hover:bg-green-800 text-white flex items-center justify-center gap-3 text-xl font-bold mt-2"
+    },
+    "language_toggle": {
+      "description": "Prominent switch for Kannada/English at the top of the screen.",
+      "styles": "flex bg-stone-200 rounded-xl p-1",
+      "active_tab": "bg-white text-stone-900 shadow-sm rounded-lg py-2 px-4 font-bold text-lg",
+      "inactive_tab": "text-stone-500 py-2 px-4 font-medium text-lg"
+    },
+    "inputs": {
+      "styles": "h-16 text-lg px-4 rounded-xl border-2 border-stone-300 focus:border-terracotta focus:ring-2 focus:ring-terracotta/20 bg-white"
+    }
+  },
+  "motion_and_interaction": {
+    "hover": "Use scale effects (active:scale-95) for buttons to provide tactile feedback.",
+    "transitions": "Fast transitions (duration-150 ease-out) for toggles.",
+    "accessibility": "Ensure all interactive elements have focus rings visible outdoors (ring-4 ring-offset-2)."
+  },
+  "media_urls": {
+    "hero_onboarding": {
+      "url": "https://static.prod-images.emergentagent.com/jobs/7813f005-34a7-4562-a352-86646547c446/images/e8df30f1a3244c87ea5ea6478973d9911f14ed6e794a0c0f2a7b4dfd2707befd.png",
+      "description": "Friendly minimalist illustration of a domestic worker for the onboarding screen."
+    },
+    "app_logo": {
+      "url": "https://static.prod-images.emergentagent.com/jobs/7813f005-34a7-4562-a352-86646547c446/images/e2727b43374dcf18a9d416172fe33897446ecab45bb1ce15e8c9693d014b881e.png",
+      "description": "Mane-Kelsa App Logo Icon."
+    },
+    "worker_portraits": [
+      {
+        "url": "https://images.unsplash.com/photo-1614025000673-edf238aaf5d4?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA2OTV8MHwxfHNlYXJjaHwzfHxpbmRpYW4lMjB3b3JrZXIlMjBwb3J0cmFpdHxlbnwwfHx8fDE3Nzg4NTkyMDJ8MA&ixlib=rb-4.1.0&q=85",
+        "description": "Indian female worker portrait (Cleaning/Cooking)."
+      },
+      {
+        "url": "https://images.pexels.com/photos/14796899/pexels-photo-14796899.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "description": "Indian male worker portrait (Driver/General Help)."
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1651001525995-b7171e96eef8?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1NjZ8MHwxfHNlYXJjaHwxfHxpbmRpYW4lMjBnYXJkZW5lciUyMHBvcnRyYWl0fGVufDB8fHx8MTc3ODg1OTIwMnww&ixlib=rb-4.1.0&q=85",
+        "description": "Indian male gardener portrait."
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1635341540339-383762dc889e?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1NjZ8MHwxfHNlYXJjaHwyfHxpbmRpYW4lMjBnYXJkZW5lciUyMHBvcnRyYWl0fGVufDB8fHx8MTc3ODg1OTIwMnww&ixlib=rb-4.1.0&q=85",
+        "description": "Indian female portrait (Childcare/Cleaning)."
+      }
+    ]
+  },
+  "icons": {
+    "library": "lucide-react",
+    "usage_rules": "Icons MUST accompany text for all major actions (e.g., Phone icon + 'Call', Broom icon + 'Cleaning'). Use large stroke widths (strokeWidth={2.5}) for visibility.",
+    "key_icons": ["Phone", "ThumbsUp", "MapPin", "User", "Briefcase", "Globe"]
+  },
+  "instructions_to_main_agent": [
+    "Build a mobile-first UI using Tailwind CSS and React components.",
+    "DO NOT use Inter font. Use Manrope for English and integrate Noto Sans Kannada.",
+    "Ensure ALL interactive elements (buttons, inputs, toggles) have a minimum height of 56px (`h-14` or `h-16`).",
+    "Strictly follow the color palette: Off-white background, solid white cards with stone-200 borders, Terracotta primary actions.",
+    "Implement the large Availability Toggle logic with strong Green/Gray visual feedback.",
+    "The UI must be highly visible outdoors: avoid soft shadows and rely on 2px solid borders for separation.",
+    "Cards displaying workers must have the worker's photo prominently featured (circular, large) and a full-width green Call button.",
+    "All interactive elements MUST include data-testid attributes for testing.",
+    "Avoid standard tech gradients. Use flat, bold colors to establish trust and simplicity."
+  ]
+}
