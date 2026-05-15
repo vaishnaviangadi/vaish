@@ -1,16 +1,27 @@
-import { Text, View, StyleSheet, Image } from "react-native";
-
-const EXPO_PUBLIC_BACKEND_URL = process.env.EXPO_PUBLIC_BACKEND_URL;
+import { useEffect } from "react";
+import { View, ActivityIndicator, StyleSheet } from "react-native";
+import { useRouter } from "expo-router";
+import { useApp } from "@/src/context";
+import { COLORS } from "@/src/theme";
 
 export default function Index() {
-  console.log(EXPO_PUBLIC_BACKEND_URL, "EXPO_PUBLIC_BACKEND_URL");
+  const router = useRouter();
+  const { user, ready } = useApp();
+
+  useEffect(() => {
+    if (!ready) return;
+    if (!user) {
+      router.replace("/language");
+    } else if (user.role === "worker") {
+      router.replace("/worker-dashboard");
+    } else {
+      router.replace("/employer-home");
+    }
+  }, [ready, user, router]);
 
   return (
-    <View style={styles.container}>
-      <Image
-        source={require("../assets/images/app-image.png")}
-        style={styles.image}
-      />
+    <View style={styles.container} testID="splash-screen">
+      <ActivityIndicator size="large" color={COLORS.primary} />
     </View>
   );
 }
@@ -18,13 +29,8 @@ export default function Index() {
 const styles = StyleSheet.create({
   container: {
     flex: 1,
-    backgroundColor: "#0c0c0c",
+    backgroundColor: COLORS.bg,
     alignItems: "center",
     justifyContent: "center",
-  },
-  image: {
-    width: "100%",
-    height: "100%",
-    resizeMode: "contain",
   },
 });
