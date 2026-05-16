@@ -1,0 +1,123 @@
+{
+  "theme": "LIGHT",
+  "archetype": "1_Organic_Earthy",
+  "instructions_to_main_agent": [
+    "Build a mobile-first web app (PWA style) optimized for Next Billion Users (NBU) in tier-3 India.",
+    "ALL UI TEXT MUST BE IN KANNADA. Use the provided kannada_localization_dictionary. English translations can be left in comments.",
+    "Use extremely large tap targets (minimum 64px height for primary actions).",
+    "Never rely on icons alone; ALWAYS pair icons with Kannada text.",
+    "Use crisp 2px solid borders for cards and containers. Avoid soft drop-shadows as they reduce clarity for semi-literate users.",
+    "Prominently feature the 'Availability Toggle' with a clear Green (Available) vs Grey/Red (Unavailable) state and pulsing animation when active.",
+    "Include 'data-testid' attributes on all interactive elements (buttons, inputs, cards).",
+    "Use 'Anek Kannada' or similar Google Font for Kannada support as the primary font."
+  ],
+  "typography": {
+    "font_family": {
+      "heading": "'Anek Kannada', sans-serif",
+      "body": "'Anek Kannada', sans-serif"
+    },
+    "sizes": {
+      "h1": "text-3xl sm:text-4xl font-extrabold tracking-tight",
+      "h2": "text-2xl sm:text-3xl font-bold",
+      "h3": "text-xl font-bold",
+      "body_large": "text-lg font-medium",
+      "body": "text-base font-normal",
+      "button": "text-xl font-bold"
+    },
+    "guidelines": "Ensure high contrast. Do not use weights below 400. Semi-literate users need thicker, clearer glyphs."
+  },
+  "colors": {
+    "background": {
+      "base": "#FDFBF7",
+      "surface": "#FFFFFF",
+      "header": "#FFF2E5"
+    },
+    "primary": {
+      "brand": "#D94838",
+      "hover": "#C0392B",
+      "text_on_primary": "#FFFFFF"
+    },
+    "secondary": {
+      "marigold": "#F39C12",
+      "earth": "#8D6E63"
+    },
+    "status": {
+      "available_green": "#27AE60",
+      "unavailable_grey": "#95A5A6",
+      "warning": "#E67E22"
+    },
+    "text": {
+      "high_emphasis": "#1A1A1A",
+      "medium_emphasis": "#4A4A4A"
+    },
+    "borders": {
+      "default": "#E0D4C8",
+      "active": "#D94838"
+    }
+  },
+  "spacing_and_layout": {
+    "philosophy": "Generous spacing. No dense grids. One primary action per screen.",
+    "container_padding": "p-4 sm:p-6",
+    "gap_standard": "gap-4",
+    "gap_large": "gap-8",
+    "button_height": "h-16",
+    "card_radius": "rounded-2xl"
+  },
+  "components": {
+    "buttons": {
+      "primary": "w-full h-16 bg-[#D94838] text-white text-xl font-bold rounded-2xl flex items-center justify-center gap-3 active:scale-95 transition-transform",
+      "call_action": "w-full h-16 bg-[#27AE60] text-white text-xl font-bold rounded-2xl flex items-center justify-center gap-3 active:scale-95",
+      "secondary": "w-full h-16 bg-[#FFF2E5] text-[#D94838] border-2 border-[#D94838] text-xl font-bold rounded-2xl flex items-center justify-center gap-3 active:scale-95"
+    },
+    "cards": {
+      "worker_card": "bg-white border-2 border-[#E0D4C8] rounded-2xl p-4 flex flex-col gap-4 relative overflow-hidden",
+      "status_badge": "px-3 py-1.5 rounded-full text-sm font-bold flex items-center gap-2"
+    },
+    "toggles": {
+      "availability_switch": "Scale up shadcn Switch. Track must be h-10 w-20, thumb h-8 w-8. Green when active, pulsing outer ring."
+    }
+  },
+  "motion": {
+    "guidelines": "Keep animations simple and meaningful. Use a pulsing green dot animation for the 'Available' status to draw attention.",
+    "pulse_animation": "animate-[pulse_2s_cubic-bezier(0.4,0,0.6,1)_infinite]"
+  },
+  "icons": {
+    "library": "@phosphor-icons/react",
+    "weight": "fill",
+    "guidelines": "Icons MUST accompany text. Size them large (32px or w-8 h-8)."
+  },
+  "kannada_localization_dictionary": {
+    "worker_dashboard": "ಕೆಲಸಗಾರನ ಡ್ಯಾಶ್‌ಬೋರ್ಡ್",
+    "employer_home": "ಹತ್ತಿರದ ಕೆಲಸಗಾರರು",
+    "available_today": "ಇಂದು ಲಭ್ಯವಿದೆ",
+    "not_available": "ಲಭ್ಯವಿಲ್ಲ",
+    "call_now": "ಕರೆ ಮಾಡಿ",
+    "rate_worker": "ರೇಟಿಂಗ್ ನೀಡಿ",
+    "skills": "ಕೌಶಲ್ಯಗಳು",
+    "cleaning": "ಸ್ವಚ್ಛಗೊಳಿಸುವಿಕೆ",
+    "gardening": "ತೋಟಗಾರಿಕೆ",
+    "daily_rate": "ದೈನಂದಿನ ಕೂಲಿ",
+    "rupees": "ರೂ.",
+    "distance": "ಕಿ.ಮೀ ದೂರದಲ್ಲಿದ್ದಾರೆ",
+    "i_am_worker": "ನಾನು ಕೆಲಸಗಾರ",
+    "i_am_employer": "ನಾನು ಕೆಲಸ ಕೊಡುವವನು",
+    "thumbs_up": "ಉತ್ತಮ ಕೆಲಸ"
+  },
+  "media": {
+    "app_header_texture": {
+      "url": "https://static.prod-images.emergentagent.com/jobs/0ef95ac8-d7ab-4866-a078-25812f43d972/images/d43a73aab530826dbc59ffaa686031607123fa3d3fb536ccc2bbaaa9922c80b4.png",
+      "description": "Warm, earthy terracotta and marigold background. Use behind the top header profile section for visual warmth.",
+      "usage": "bg-cover opacity-20"
+    },
+    "worker_avatar_cleaner": {
+      "url": "https://static.prod-images.emergentagent.com/jobs/0ef95ac8-d7ab-4866-a078-25812f43d972/images/b41bdd855bb58a50841e506a019e6000b81c80d46f111ef6369cd4ec05baebad.png",
+      "description": "Portrait of a female domestic cleaner in a saree.",
+      "usage": "Profile picture in Worker detail view or worker list"
+    },
+    "worker_avatar_gardener": {
+      "url": "https://static.prod-images.emergentagent.com/jobs/0ef95ac8-d7ab-4866-a078-25812f43d972/images/7d58b8b8e76f5ddddd6c5674a021b85d2de7d4e9700c1920953a62eddb36ebf4.png",
+      "description": "Portrait of a male gardener.",
+      "usage": "Profile picture in Worker detail view or worker list"
+    }
+  }
+}
