@@ -1,0 +1,30 @@
+// Mane-Kelsa theme based on design_guidelines.json
+export const theme = {
+  colors: {
+    bg: "#FDFBF7",
+    surface: "#FFFFFF",
+    header: "#FFF2E5",
+    primary: "#D94838",
+    primaryHover: "#C0392B",
+    marigold: "#F39C12",
+    earth: "#8D6E63",
+    available: "#27AE60",
+    unavailable: "#95A5A6",
+    warning: "#E67E22",
+    textHigh: "#1A1A1A",
+    textMed: "#4A4A4A",
+    border: "#E0D4C8",
+    onPrimary: "#FFFFFF",
+  },
+  spacing: { xs: 4, sm: 8, md: 16, lg: 24, xl: 32 },
+  radius: { md: 12, lg: 16, xl: 20 },
+  font: {
+    h1: 32,
+    h2: 26,
+    h3: 22,
+    body: 18,
+    bodyLg: 20,
+    button: 20,
+    small: 14,
+  },
+};
